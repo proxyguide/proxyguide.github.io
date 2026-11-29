@@ -1892,6 +1892,29 @@
 
               
             
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../diy-nodes/trojan-on-sing-box/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    使用 sing-box 搭建 Trojan 节点
+    
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+              
+            
           </ul>
         </nav>
       
@@ -2577,6 +2600,15 @@
   
 </li>
         
+          <li class="md-nav__item">
+  <a href="#diy-nodes-trojan-on-sing-box" class="md-nav__link">
+    <span class="md-ellipsis">
+      12.6 使用 sing-box 搭建 Trojan 节点
+    </span>
+  </a>
+  
+</li>
+        
       </ul>
     </nav>
   
@@ -3242,6 +3274,15 @@
   
 </li>
         
+          <li class="md-nav__item">
+  <a href="#diy-nodes-trojan-on-sing-box" class="md-nav__link">
+    <span class="md-ellipsis">
+      12.6 使用 sing-box 搭建 Trojan 节点
+    </span>
+  </a>
+  
+</li>
+        
       </ul>
     </nav>
   
@@ -3380,6 +3421,7 @@ document.getElementById("printpdfbtn").addEventListener('click', printPdf, false
 <li><a href="#diy-nodes-hysteria2-on-sing-box">使用 sing-box 搭建 Hysteria2 节点</a></li>
 <li><a href="#diy-nodes-tuic-on-sing-box">使用 sing-box 搭建 Tuic 节点</a></li>
 <li><a href="#diy-nodes-anytls-on-sing-box">使用 sing-box 搭建 Anytls 节点</a></li>
+<li><a href="#diy-nodes-trojan-on-sing-box">使用 sing-box 搭建 Trojan 节点</a></li>
 <li><a href="#diy-nodes-anytls-reality-on-sing-box">使用 sing-box 搭建 Anytls + Reality 节点</a></li>
 </ul>
 <h2 id="index-14">1.4. 其他<a class="headerlink" href="#index-14" title="Permanent link">¶</a></h2>
@@ -3686,10 +3728,10 @@ https://github.com/Abao130/dingyue-tools --></body></html></section><section cla
 <h2 id="hiddifyapp-linux-4-appimage">4. AppImage 安装方式<a class="headerlink" href="#hiddifyapp-linux-4-appimage" title="Permanent link">¶</a></h2>
 <p>AppImage是一种用于Linux系统的便携式软件分发格式，其核心设计理念是“一个文件即一个应用程序”。该格式旨在解决Linux生态中因发行版众多（如Ubuntu、Debian、Fedora等）导致的软件包格式不统一问题。‌</p>
 <div class="language-bash highlight"><pre><span></span><code><span id="__span-0-1"><a id="__codelineno-0-1" name="__codelineno-0-1" href="#hiddifyapp-linux-__codelineno-0-1"></a><span class="c1"># 下载 Hiddify AppImage包</span>
-</span><span id="__span-0-2"><a id="__codelineno-0-2" name="__codelineno-0-2" href="#hiddifyapp-linux-__codelineno-0-2"></a>wget<span class="w"> </span>-O<span class="w"> </span>/tmp/Hiddify-Linux-x64-AppImage.AppImage<span class="w"> </span>https://github.tbap.top/https://github.com/hiddify/hiddify-app/releases/download/v4.1.1/Hiddify-Linux-x64-AppImage.AppImage
+</span><span id="__span-0-2"><a id="__codelineno-0-2" name="__codelineno-0-2" href="#hiddifyapp-linux-__codelineno-0-2"></a>curl<span class="w"> </span>-A<span class="w"> </span><span class="s2">"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36"</span><span class="w"> </span>--output<span class="w"> </span>/tmp/Hiddify-Linux-x64-AppImage.AppImage<span class="w"> </span>https://github.tbap.top/https://github.com/hiddify/hiddify-app/releases/download/v4.1.1/Hiddify-Linux-x64-AppImage.AppImage
 </span><span id="__span-0-3"><a id="__codelineno-0-3" name="__codelineno-0-3" href="#hiddifyapp-linux-__codelineno-0-3"></a>
 </span><span id="__span-0-4"><a id="__codelineno-0-4" name="__codelineno-0-4" href="#hiddifyapp-linux-__codelineno-0-4"></a><span class="c1"># 下载Hiddify 图标，后续创建桌面快捷方式需要用到</span>
-</span><span id="__span-0-5"><a id="__codelineno-0-5" name="__codelineno-0-5" href="#hiddifyapp-linux-__codelineno-0-5"></a>wget<span class="w"> </span>-O<span class="w"> </span>/tmp/Hiddify.ico<span class="w"> </span>https://github.tbap.top/https://raw.githubusercontent.com/hiddify/hiddify.com/refs/heads/main/docs/assets/favicon.ico
+</span><span id="__span-0-5"><a id="__codelineno-0-5" name="__codelineno-0-5" href="#hiddifyapp-linux-__codelineno-0-5"></a>curl<span class="w"> </span>-A<span class="w"> </span><span class="s2">"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36"</span><span class="w"> </span>--output<span class="w"> </span>/tmp/Hiddify.ico<span class="w"> </span>https://github.tbap.top/https://raw.githubusercontent.com/hiddify/hiddify.com/refs/heads/main/docs/assets/favicon.ico
 </span><span id="__span-0-6"><a id="__codelineno-0-6" name="__codelineno-0-6" href="#hiddifyapp-linux-__codelineno-0-6"></a>
 </span><span id="__span-0-7"><a id="__codelineno-0-7" name="__codelineno-0-7" href="#hiddifyapp-linux-__codelineno-0-7"></a><span class="c1"># 将AppImage复制到 Applications 目录下</span>
 </span><span id="__span-0-8"><a id="__codelineno-0-8" name="__codelineno-0-8" href="#hiddifyapp-linux-__codelineno-0-8"></a>cp<span class="w"> </span>/tmp/Hiddify-Linux-x64-AppImage.AppImage<span class="w"> </span>~/Applications/Hiddify-Linux-x64-AppImage.AppImage
@@ -3719,7 +3761,7 @@ https://github.com/Abao130/dingyue-tools --></body></html></section><section cla
 <h3 id="hiddifyapp-linux-41-apt-debian-ubuntu-mint-mx-kubuntu-zorin">4.1. <strong>apt 安装方式 （适用于 debian 系列发行版 如：Ubuntu, Mint, MX, Kubuntu, Zorin 等等）</strong><a class="headerlink" href="#hiddifyapp-linux-41-apt-debian-ubuntu-mint-mx-kubuntu-zorin" title="Permanent link">¶</a></h3>
 <p>对于 Debian 系列发行版（Ubuntu, Mint, MX, Kubuntu, Zorin 等等）, 可以使用 deb 安装包进行安装</p>
 <div class="language-bash highlight"><pre><span></span><code><span id="__span-2-1"><a id="__codelineno-2-1" name="__codelineno-2-1" href="#hiddifyapp-linux-__codelineno-2-1"></a><span class="c1"># 下载Hiddify debian包</span>
-</span><span id="__span-2-2"><a id="__codelineno-2-2" name="__codelineno-2-2" href="#hiddifyapp-linux-__codelineno-2-2"></a>wget<span class="w"> </span>-O<span class="w"> </span>/tmp/Hiddify-Debian-x64.deb<span class="w"> </span>https://github.tbap.top/https://github.com/hiddify/hiddify-app/releases/download/v4.1.1/Hiddify-Debian-x64.deb
+</span><span id="__span-2-2"><a id="__codelineno-2-2" name="__codelineno-2-2" href="#hiddifyapp-linux-__codelineno-2-2"></a>curl<span class="w"> </span>-A<span class="w"> </span><span class="s2">"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36"</span><span class="w"> </span>--output<span class="w"> </span>/tmp/Hiddify-Debian-x64.deb<span class="w"> </span>https://github.tbap.top/https://github.com/hiddify/hiddify-app/releases/download/v4.1.1/Hiddify-Debian-x64.deb
 </span><span id="__span-2-3"><a id="__codelineno-2-3" name="__codelineno-2-3" href="#hiddifyapp-linux-__codelineno-2-3"></a>
 </span><span id="__span-2-4"><a id="__codelineno-2-4" name="__codelineno-2-4" href="#hiddifyapp-linux-__codelineno-2-4"></a><span class="c1"># 安装 Hiddify</span>
 </span><span id="__span-2-5"><a id="__codelineno-2-5" name="__codelineno-2-5" href="#hiddifyapp-linux-__codelineno-2-5"></a>sudo<span class="w"> </span>apt<span class="w"> </span>install<span class="w"> </span>/tmp/Hiddify-Debian-x64.deb
@@ -4293,7 +4335,7 @@ https://github.com/Abao130/dingyue-tools --></body></html></section><section cla
 </ul>
 <h2 id="hiddifyapp-cli-1-hiddifycli">1. 下载 HiddifyCli<a class="headerlink" href="#hiddifyapp-cli-1-hiddifycli" title="Permanent link">¶</a></h2>
 <p>要下载此应用程序，请转到<a href="https://github.com/hiddify/hiddify-core/releases">此处</a>并下载与您的处理器相关的文件。</p>
-<div class="language-bash highlight"><pre><span></span><code><span id="__span-0-1"><a id="__codelineno-0-1" name="__codelineno-0-1" href="#hiddifyapp-cli-__codelineno-0-1"></a>wget<span class="w"> </span>-O<span class="w"> </span>/tmp/hiddify-cli-linux-amd64.tar.gz<span class="w"> </span>https://github.tbap.top/https://github.com/hiddify/hiddify-core/releases/download/v3.1.8/hiddify-cli-linux-amd64.tar.gz
+<div class="language-bash highlight"><pre><span></span><code><span id="__span-0-1"><a id="__codelineno-0-1" name="__codelineno-0-1" href="#hiddifyapp-cli-__codelineno-0-1"></a>curl<span class="w"> </span>-A<span class="w"> </span><span class="s2">"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36"</span><span class="w"> </span>--output<span class="w"> </span>/tmp/hiddify-cli-linux-amd64.tar.gz<span class="w"> </span>https://github.tbap.top/https://github.com/hiddify/hiddify-core/releases/download/v3.1.8/hiddify-cli-linux-amd64.tar.gz
 </span><span id="__span-0-2"><a id="__codelineno-0-2" name="__codelineno-0-2" href="#hiddifyapp-cli-__codelineno-0-2"></a>
 </span><span id="__span-0-3"><a id="__codelineno-0-3" name="__codelineno-0-3" href="#hiddifyapp-cli-__codelineno-0-3"></a>
 </span><span id="__span-0-4"><a id="__codelineno-0-4" name="__codelineno-0-4" href="#hiddifyapp-cli-__codelineno-0-4"></a>sudo<span class="w"> </span>tar<span class="w"> </span>-xvzf<span class="w"> </span>/tmp/hiddify-cli-linux-amd64.tar.gz<span class="w"> </span>-C<span class="w"> </span>/usr/local/
@@ -4437,13 +4479,13 @@ GTK3（GIMP Toolkit 3） 是一个 跨平台 GUI（图形用户界面）工具�
 <p>从 <a href="https://flclash.cc/download.html">FlClash 的官网</a> 或 <a href="https://github.com/chen08209/FlClash/releases">GitHub Releases 页面</a>下载 Linux 版本。</p>
 <p>官网“Download”页面中，有以下几种 Linux 可选文件：AppImage、RPM、Deb 等。</p>
 <div class="language-bash highlight"><pre><span></span><code><span id="__span-1-1"><a id="__codelineno-1-1" name="__codelineno-1-1" href="#clash-flclash-install-on-linux-__codelineno-1-1"></a><span class="c1"># 对于Redhat 系列 Linux 发行版如：Centos, Fedora, AlmaLinux, Rocky Linux 等， 下载FlClash rpm包命令如下</span>
-</span><span id="__span-1-2"><a id="__codelineno-1-2" name="__codelineno-1-2" href="#clash-flclash-install-on-linux-__codelineno-1-2"></a>wget<span class="w"> </span>-O<span class="w"> </span>/tmp/FlClash-0.9.3-linux-amd64.rpm<span class="w"> </span>https://github.tbap.top/https://github.com/chen08209/FlClash/releases/download/v0.9.3/FlClash-0.9.3-linux-amd64.rpm
+</span><span id="__span-1-2"><a id="__codelineno-1-2" name="__codelineno-1-2" href="#clash-flclash-install-on-linux-__codelineno-1-2"></a>curl<span class="w"> </span>-A<span class="w"> </span><span class="s2">"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36"</span><span class="w"> </span>--output<span class="w"> </span>/tmp/FlClash-0.9.3-linux-amd64.rpm<span class="w"> </span>https://github.tbap.top/https://github.com/chen08209/FlClash/releases/download/v0.9.3/FlClash-0.9.3-linux-amd64.rpm
 </span><span id="__span-1-3"><a id="__codelineno-1-3" name="__codelineno-1-3" href="#clash-flclash-install-on-linux-__codelineno-1-3"></a>
 </span><span id="__span-1-4"><a id="__codelineno-1-4" name="__codelineno-1-4" href="#clash-flclash-install-on-linux-__codelineno-1-4"></a><span class="c1"># 对于 Debian 系列发行版（Ubuntu, Mint, MX, Kubuntu, Zorin 等等）, 可以使用 deb 安装包进行安装, 下载FlClash debian包命令如下</span>
-</span><span id="__span-1-5"><a id="__codelineno-1-5" name="__codelineno-1-5" href="#clash-flclash-install-on-linux-__codelineno-1-5"></a>wget<span class="w"> </span>-O<span class="w"> </span>/tmp/FlClash-0.9.3-linux-amd64.deb<span class="w"> </span>https://github.tbap.top/https://github.com/chen08209/FlClash/releases/download/v0.9.3/FlClash-0.9.3-linux-amd64.deb
+</span><span id="__span-1-5"><a id="__codelineno-1-5" name="__codelineno-1-5" href="#clash-flclash-install-on-linux-__codelineno-1-5"></a>curl<span class="w"> </span>-A<span class="w"> </span><span class="s2">"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36"</span><span class="w"> </span>--output<span class="w"> </span>/tmp/FlClash-0.9.3-linux-amd64.deb<span class="w"> </span>https://github.tbap.top/https://github.com/chen08209/FlClash/releases/download/v0.9.3/FlClash-0.9.3-linux-amd64.deb
 </span><span id="__span-1-6"><a id="__codelineno-1-6" name="__codelineno-1-6" href="#clash-flclash-install-on-linux-__codelineno-1-6"></a>
 </span><span id="__span-1-7"><a id="__codelineno-1-7" name="__codelineno-1-7" href="#clash-flclash-install-on-linux-__codelineno-1-7"></a><span class="c1"># 对于其他Linux发现版可以下载AppImage安装包</span>
-</span><span id="__span-1-8"><a id="__codelineno-1-8" name="__codelineno-1-8" href="#clash-flclash-install-on-linux-__codelineno-1-8"></a>wget<span class="w"> </span>-O<span class="w"> </span>/tmp/FlClash-0.9.3-linux-amd64.AppImage<span class="w"> </span>https://github.tbap.top/https://github.com/chen08209/FlClash/releases/download/v0.9.3/FlClash-0.9.3-linux-amd64.AppImage
+</span><span id="__span-1-8"><a id="__codelineno-1-8" name="__codelineno-1-8" href="#clash-flclash-install-on-linux-__codelineno-1-8"></a>curl<span class="w"> </span>-A<span class="w"> </span><span class="s2">"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36"</span><span class="w"> </span>--output<span class="w"> </span>/tmp/FlClash-0.9.3-linux-amd64.AppImage<span class="w"> </span>https://github.tbap.top/https://github.com/chen08209/FlClash/releases/download/v0.9.3/FlClash-0.9.3-linux-amd64.AppImage
 </span></code></pre></div>
 <blockquote>
 <p>以上都是通过代理 ghfast.top 进行下载，可以有效避免墙对 github 的干扰。</p>
@@ -4500,7 +4542,7 @@ GTK3（GIMP Toolkit 3） 是一个 跨平台 GUI（图形用户界面）工具�
 <p>1.开机自启–工具–应用程序</p>
 <p><a class="glightbox" data-type="image" data-width="auto" data-height="auto" href="https://proxyguide.github.io/images/clash/5.1WHrvgaq.webp" data-desc-position="bottom"><img alt="FlClash开机自启" src="https://proxyguide.github.io/images/clash/5.1WHrvgaq.webp"></a></p>
 <p><a class="glightbox" data-type="image" data-width="auto" data-height="auto" href="https://proxyguide.github.io/images/clash/6.ByqchRAq.webp" data-desc-position="bottom"><img alt="FlClash其他设置" src="https://proxyguide.github.io/images/clash/6.ByqchRAq.webp"></a></p>
-<h2 id="clash-flclash-install-on-linux-11-flclash">11. 如何卸载 FlClash<a class="headerlink" href="#clash-flclash-install-on-linux-11-flclash" title="Permanent link">¶</a></h2>
+<h2 id="clash-flclash-install-on-linux-11-flclash">11. 如何彻底卸载 FlClash<a class="headerlink" href="#clash-flclash-install-on-linux-11-flclash" title="Permanent link">¶</a></h2>
 <div class="language-bash highlight"><pre><span></span><code><span id="__span-6-1"><a id="__codelineno-6-1" name="__codelineno-6-1" href="#clash-flclash-install-on-linux-__codelineno-6-1"></a><span class="c1"># 对于Redhat 系列 Linux 发行版如：Centos, Fedora, AlmaLinux, Rocky Linux 等， 下载FlClash rpm包命令如下</span>
 </span><span id="__span-6-2"><a id="__codelineno-6-2" name="__codelineno-6-2" href="#clash-flclash-install-on-linux-__codelineno-6-2"></a>sudo<span class="w"> </span>dnf<span class="w"> </span>remove<span class="w"> </span>FlClash
 </span><span id="__span-6-3"><a id="__codelineno-6-3" name="__codelineno-6-3" href="#clash-flclash-install-on-linux-__codelineno-6-3"></a>
@@ -4967,7 +5009,7 @@ GTK3（GIMP Toolkit 3） 是一个 跨平台 GUI（图形用户界面）工具�
 <p>对于 Debian 系列发行版（Debian、Ubuntu、 Mint、 MX、 Kubuntu、Zorin 等等）</p>
 <p>使用命令行安装：</p>
 <div class="language-bash highlight"><pre><span></span><code><span id="__span-0-1"><a id="__codelineno-0-1" name="__codelineno-0-1" href="#clash-clash-nyanpasu-linux-__codelineno-0-1"></a><span class="c1"># 这里使用ghfast代理下载，避免github下载超时或被阻碍的情况</span>
-</span><span id="__span-0-2"><a id="__codelineno-0-2" name="__codelineno-0-2" href="#clash-clash-nyanpasu-linux-__codelineno-0-2"></a>wget<span class="w"> </span>-O<span class="w"> </span>/tmp/clash-nyanpasu_1.6.1_amd64.deb<span class="w"> </span>https://github.tbap.top/https://github.com/libnyanpasu/clash-nyanpasu/releases/download/v1.6.1/clash-nyanpasu_1.6.1_amd64.deb
+</span><span id="__span-0-2"><a id="__codelineno-0-2" name="__codelineno-0-2" href="#clash-clash-nyanpasu-linux-__codelineno-0-2"></a>curl<span class="w"> </span>-A<span class="w"> </span><span class="s2">"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36"</span><span class="w"> </span>--output<span class="w"> </span>/tmp/clash-nyanpasu_1.6.1_amd64.deb<span class="w"> </span>https://github.tbap.top/https://github.com/libnyanpasu/clash-nyanpasu/releases/download/v1.6.1/clash-nyanpasu_1.6.1_amd64.deb
 </span><span id="__span-0-3"><a id="__codelineno-0-3" name="__codelineno-0-3" href="#clash-clash-nyanpasu-linux-__codelineno-0-3"></a>
 </span><span id="__span-0-4"><a id="__codelineno-0-4" name="__codelineno-0-4" href="#clash-clash-nyanpasu-linux-__codelineno-0-4"></a><span class="c1"># 安装Clash nyanpasu</span>
 </span><span id="__span-0-5"><a id="__codelineno-0-5" name="__codelineno-0-5" href="#clash-clash-nyanpasu-linux-__codelineno-0-5"></a>sudo<span class="w"> </span>apt<span class="w"> </span>install<span class="w"> </span>/tmp/clash-nyanpasu_1.6.1_amd64.deb
@@ -4975,7 +5017,7 @@ GTK3（GIMP Toolkit 3） 是一个 跨平台 GUI（图形用户界面）工具�
 <h4 id="clash-clash-nyanpasu-linux-332-redhat-linux-v2raya">3.3.2. Redhat 系列 Linux 系统下载并安装 v2rayA<a class="headerlink" href="#clash-clash-nyanpasu-linux-332-redhat-linux-v2raya" title="Permanent link">¶</a></h4>
 <p>对于 Redhat 系列发行版（RHEL、 Centos、 Fedora、 AlmaLinux、Rocky Linux 等等）</p>
 <div class="language-bash highlight"><pre><span></span><code><span id="__span-1-1"><a id="__codelineno-1-1" name="__codelineno-1-1" href="#clash-clash-nyanpasu-linux-__codelineno-1-1"></a><span class="c1"># 这里使用ghfast代理下载，避免github下载超时或被阻碍的情况</span>
-</span><span id="__span-1-2"><a id="__codelineno-1-2" name="__codelineno-1-2" href="#clash-clash-nyanpasu-linux-__codelineno-1-2"></a>wget<span class="w"> </span>-O<span class="w"> </span>/tmp/clash-nyanpasu-1.6.1-1.x86_64.rpm<span class="w"> </span>https://github.tbap.top/https://github.com/libnyanpasu/clash-nyanpasu/releases/download/v1.6.1/clash-nyanpasu-1.6.1-1.x86_64.rpm
+</span><span id="__span-1-2"><a id="__codelineno-1-2" name="__codelineno-1-2" href="#clash-clash-nyanpasu-linux-__codelineno-1-2"></a>curl<span class="w"> </span>-A<span class="w"> </span><span class="s2">"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36"</span><span class="w"> </span>--output<span class="w"> </span>/tmp/clash-nyanpasu-1.6.1-1.x86_64.rpm<span class="w"> </span>https://github.tbap.top/https://github.com/libnyanpasu/clash-nyanpasu/releases/download/v1.6.1/clash-nyanpasu-1.6.1-1.x86_64.rpm
 </span><span id="__span-1-3"><a id="__codelineno-1-3" name="__codelineno-1-3" href="#clash-clash-nyanpasu-linux-__codelineno-1-3"></a>
 </span><span id="__span-1-4"><a id="__codelineno-1-4" name="__codelineno-1-4" href="#clash-clash-nyanpasu-linux-__codelineno-1-4"></a>
 </span><span id="__span-1-5"><a id="__codelineno-1-5" name="__codelineno-1-5" href="#clash-clash-nyanpasu-linux-__codelineno-1-5"></a><span class="c1"># # 安装Clash nyanpasu</span>
@@ -5481,13 +5523,13 @@ GTK3（GIMP Toolkit 3） 是一个 跨平台 GUI（图形用户界面）工具�
 <p>根据自己的芯片类型选择安装程序，这里以 <a href="https://github.tbap.top/https://github.com/clash-verge-rev/clash-verge-rev/releases/download/v2.5.2/Clash.Verge-2.5.2-1.x86_64.rpm">Clash Verge-2.5.2-1.x86_64.rpm</a> 和 <a href="https://github.tbap.top/https://github.com/clash-verge-rev/clash-verge-rev/releases/download/v2.5.2/Clash.Verge_2.5.2_amd64.deb">Clash Verge_2.5.2_amd64.deb</a> 为例进行安装。</p>
 <div class="language-bash highlight"><pre><span></span><code><span id="__span-0-1"><a id="__codelineno-0-1" name="__codelineno-0-1" href="#clash-clash-verge-on-linux-__codelineno-0-1"></a><span class="c1"># 对于 Redhat 系列 Linux 发行版（Centos, Fedora, AlmaLinux, Rocky Linux 等）, 可以使用 rpm 安装包进行安装</span>
 </span><span id="__span-0-2"><a id="__codelineno-0-2" name="__codelineno-0-2" href="#clash-clash-verge-on-linux-__codelineno-0-2"></a>
-</span><span id="__span-0-3"><a id="__codelineno-0-3" name="__codelineno-0-3" href="#clash-clash-verge-on-linux-__codelineno-0-3"></a>curl<span class="w"> </span>-L<span class="w"> </span>--output<span class="w"> </span>/tmp/clash-verge-rev.rpm<span class="w"> </span>https://github.tbap.top/https://github.com/clash-verge-rev/clash-verge-rev/releases/download/v2.5.2/Clash.Verge-2.5.2-1.x86_64.rpm
+</span><span id="__span-0-3"><a id="__codelineno-0-3" name="__codelineno-0-3" href="#clash-clash-verge-on-linux-__codelineno-0-3"></a>curl<span class="w"> </span>-A<span class="w"> </span><span class="s2">"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36"</span><span class="w"> </span>-L<span class="w"> </span>--output<span class="w"> </span>/tmp/clash-verge-rev.rpm<span class="w"> </span>https://github.tbap.top/https://github.com/clash-verge-rev/clash-verge-rev/releases/download/v2.5.2/Clash.Verge-2.5.2-1.x86_64.rpm
 </span><span id="__span-0-4"><a id="__codelineno-0-4" name="__codelineno-0-4" href="#clash-clash-verge-on-linux-__codelineno-0-4"></a>
 </span><span id="__span-0-5"><a id="__codelineno-0-5" name="__codelineno-0-5" href="#clash-clash-verge-on-linux-__codelineno-0-5"></a>sudo<span class="w"> </span>rpm<span class="w"> </span>-i<span class="w"> </span>/tmp/clash-verge-rev.rpm
 </span><span id="__span-0-6"><a id="__codelineno-0-6" name="__codelineno-0-6" href="#clash-clash-verge-on-linux-__codelineno-0-6"></a>
 </span><span id="__span-0-7"><a id="__codelineno-0-7" name="__codelineno-0-7" href="#clash-clash-verge-on-linux-__codelineno-0-7"></a><span class="c1"># debian 系列发行版（Ubuntu, Mint, MX, Kubuntu, Zorin 等等）, 可以使用 deb 安装包进行安装</span>
 </span><span id="__span-0-8"><a id="__codelineno-0-8" name="__codelineno-0-8" href="#clash-clash-verge-on-linux-__codelineno-0-8"></a>
-</span><span id="__span-0-9"><a id="__codelineno-0-9" name="__codelineno-0-9" href="#clash-clash-verge-on-linux-__codelineno-0-9"></a>curl<span class="w"> </span>-L<span class="w"> </span>--output<span class="w">  </span>/tmp/clash-verge-rev.deb<span class="w">  </span>https://github.tbap.top/https://github.com/clash-verge-rev/clash-verge-rev/releases/download/v2.5.2/Clash.Verge_2.5.2_amd64.deb
+</span><span id="__span-0-9"><a id="__codelineno-0-9" name="__codelineno-0-9" href="#clash-clash-verge-on-linux-__codelineno-0-9"></a>curl<span class="w"> </span>-A<span class="w"> </span><span class="s2">"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36"</span><span class="w"> </span>-L<span class="w"> </span>--output<span class="w">  </span>/tmp/clash-verge-rev.deb<span class="w">  </span>https://github.tbap.top/https://github.com/clash-verge-rev/clash-verge-rev/releases/download/v2.5.2/Clash.Verge_2.5.2_amd64.deb
 </span><span id="__span-0-10"><a id="__codelineno-0-10" name="__codelineno-0-10" href="#clash-clash-verge-on-linux-__codelineno-0-10"></a>apt-get<span class="w"> </span>install<span class="w"> </span>-y<span class="w">  </span>/tmp/clash-verge-rev.deb
 </span></code></pre></div>
 <p>更多版本点击<a href="https://github.com/clash-verge-rev/clash-verge-rev/releases/">这里</a>下载</p>
@@ -5915,13 +5957,13 @@ GTK3（GIMP Toolkit 3） 是一个 跨平台 GUI（图形用户界面）工具�
 <p>在本文中我们使用 <a href="https://github.tbap.top/https://github.com/mihomo-party-org/clash-party/releases/download/v2.0.0/clash-party-linux-2.0.0-x86_64.rpm">clash-party-linux-2.0.0-x86_64.rpm</a> 和 <a href="https://github.tbap.top/https://github.com/mihomo-party-org/clash-party/releases/download/v2.0.0/clash-party-linux-2.0.0-amd64.deb">64位</a>安装包为例分别讲解如何在Redhat系列和Debian系列Linux操作系统上安装Clash-Party。</p>
 <div class="language-bash highlight"><pre><span></span><code><span id="__span-0-1"><a id="__codelineno-0-1" name="__codelineno-0-1" href="#clash-clash-party-on-linux-__codelineno-0-1"></a><span class="c1"># 对于 Redhat 系列 Linux 发行版（Centos, Fedora, AlmaLinux, Rocky Linux 等）, 可以使用 rpm 安装包进行安装</span>
 </span><span id="__span-0-2"><a id="__codelineno-0-2" name="__codelineno-0-2" href="#clash-clash-party-on-linux-__codelineno-0-2"></a>
-</span><span id="__span-0-3"><a id="__codelineno-0-3" name="__codelineno-0-3" href="#clash-clash-party-on-linux-__codelineno-0-3"></a>curl<span class="w"> </span>-L<span class="w"> </span>--output<span class="w"> </span>/tmp/clash-party-linux.rpm<span class="w"> </span>https://github.tbap.top/https://github.com/mihomo-party-org/clash-party/releases/download/v2.0.0/clash-party-linux-2.0.0-x86_64.rpm
+</span><span id="__span-0-3"><a id="__codelineno-0-3" name="__codelineno-0-3" href="#clash-clash-party-on-linux-__codelineno-0-3"></a>curl<span class="w"> </span>-A<span class="w"> </span><span class="s2">"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36"</span><span class="w"> </span>-L<span class="w"> </span>--output<span class="w"> </span>/tmp/clash-party-linux.rpm<span class="w"> </span>https://github.tbap.top/https://github.com/mihomo-party-org/clash-party/releases/download/v2.0.0/clash-party-linux-2.0.0-x86_64.rpm
 </span><span id="__span-0-4"><a id="__codelineno-0-4" name="__codelineno-0-4" href="#clash-clash-party-on-linux-__codelineno-0-4"></a>
 </span><span id="__span-0-5"><a id="__codelineno-0-5" name="__codelineno-0-5" href="#clash-clash-party-on-linux-__codelineno-0-5"></a>sudo<span class="w"> </span>rpm<span class="w"> </span>-i<span class="w"> </span>/tmp/clash-party-linux.rpm
 </span><span id="__span-0-6"><a id="__codelineno-0-6" name="__codelineno-0-6" href="#clash-clash-party-on-linux-__codelineno-0-6"></a>
 </span><span id="__span-0-7"><a id="__codelineno-0-7" name="__codelineno-0-7" href="#clash-clash-party-on-linux-__codelineno-0-7"></a><span class="c1"># debian 系列发行版（Ubuntu, Mint, MX, Kubuntu, Zorin 等等）, 可以使用 deb 安装包进行安装</span>
 </span><span id="__span-0-8"><a id="__codelineno-0-8" name="__codelineno-0-8" href="#clash-clash-party-on-linux-__codelineno-0-8"></a>
-</span><span id="__span-0-9"><a id="__codelineno-0-9" name="__codelineno-0-9" href="#clash-clash-party-on-linux-__codelineno-0-9"></a>curl<span class="w"> </span>-L<span class="w"> </span>--output<span class="w">  </span>/tmp/clash-party-linux.deb<span class="w">  </span>https://github.tbap.top/https://github.com/mihomo-party-org/clash-party/releases/download/v2.0.0/clash-party-linux-2.0.0-amd64.deb
+</span><span id="__span-0-9"><a id="__codelineno-0-9" name="__codelineno-0-9" href="#clash-clash-party-on-linux-__codelineno-0-9"></a>curl<span class="w"> </span>-A<span class="w"> </span><span class="s2">"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36"</span><span class="w"> </span>-L<span class="w"> </span>--output<span class="w">  </span>/tmp/clash-party-linux.deb<span class="w">  </span>https://github.tbap.top/https://github.com/mihomo-party-org/clash-party/releases/download/v2.0.0/clash-party-linux-2.0.0-amd64.deb
 </span><span id="__span-0-10"><a id="__codelineno-0-10" name="__codelineno-0-10" href="#clash-clash-party-on-linux-__codelineno-0-10"></a>apt-get<span class="w"> </span>install<span class="w"> </span>-y<span class="w">  </span>/tmp/clash-party-linux.deb
 </span></code></pre></div>
 <h2 id="clash-clash-party-on-linux-3">3. 导入订阅<a class="headerlink" href="#clash-clash-party-on-linux-3" title="Permanent link">¶</a></h2>
@@ -6627,13 +6669,13 @@ Jan 30 23:36:48 server-0hrxrx.novalocal sing-box[3807]: FATAL[0000] to continuin
 <p>根据自己的芯片类型选择安装程序，这里以 <a href="https://github.tbap.top/https://github.com/KaringX/karing/releases/download/v1.2.22.2502/karing_1.2.22.2502_linux_amd64.rpm">karing_1.2.22.2502_linux_amd64.rpm</a> 和 <a href="https://github.tbap.top/https://github.com/KaringX/karing/releases/download/v1.2.22.2502/karing_1.2.22.2502_linux_amd64.deb">karing_1.2.22.2502_linux_amd64.deb</a> 为例进行安装。</p>
 <div class="language-bash highlight"><pre><span></span><code><span id="__span-0-1"><a id="__codelineno-0-1" name="__codelineno-0-1" href="#karing-install-karing-on-linux-__codelineno-0-1"></a><span class="c1"># 对于 Redhat 系列 Linux 发行版（Centos, Fedora, AlmaLinux, Rocky Linux 等）, 可以使用 rpm 安装包进行安装</span>
 </span><span id="__span-0-2"><a id="__codelineno-0-2" name="__codelineno-0-2" href="#karing-install-karing-on-linux-__codelineno-0-2"></a>
-</span><span id="__span-0-3"><a id="__codelineno-0-3" name="__codelineno-0-3" href="#karing-install-karing-on-linux-__codelineno-0-3"></a>curl<span class="w"> </span>-L<span class="w"> </span>--output<span class="w"> </span>/tmp/karing_1.2.22.2502_linux_amd64.rpm<span class="w"> </span>https://github.tbap.top/https://github.com/KaringX/karing/releases/download/v1.2.22.2502/karing_1.2.22.2502_linux_amd64.rpm
+</span><span id="__span-0-3"><a id="__codelineno-0-3" name="__codelineno-0-3" href="#karing-install-karing-on-linux-__codelineno-0-3"></a>curl<span class="w"> </span>-A<span class="w"> </span><span class="s2">"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36"</span><span class="w"> </span>-L<span class="w"> </span>--output<span class="w"> </span>/tmp/karing_1.2.22.2502_linux_amd64.rpm<span class="w"> </span>https://github.tbap.top/https://github.com/KaringX/karing/releases/download/v1.2.22.2502/karing_1.2.22.2502_linux_amd64.rpm
 </span><span id="__span-0-4"><a id="__codelineno-0-4" name="__codelineno-0-4" href="#karing-install-karing-on-linux-__codelineno-0-4"></a>
 </span><span id="__span-0-5"><a id="__codelineno-0-5" name="__codelineno-0-5" href="#karing-install-karing-on-linux-__codelineno-0-5"></a>sudo<span class="w"> </span>rpm<span class="w"> </span>-ivh<span class="w"> </span>--nodeps<span class="w"> </span>/tmp/karing_1.2.22.2502_linux_amd64.rpm
 </span><span id="__span-0-6"><a id="__codelineno-0-6" name="__codelineno-0-6" href="#karing-install-karing-on-linux-__codelineno-0-6"></a>
 </span><span id="__span-0-7"><a id="__codelineno-0-7" name="__codelineno-0-7" href="#karing-install-karing-on-linux-__codelineno-0-7"></a><span class="c1"># debian 系列发行版（Ubuntu, Mint, MX, Kubuntu, Zorin 等等）, 可以使用 deb 安装包进行安装</span>
 </span><span id="__span-0-8"><a id="__codelineno-0-8" name="__codelineno-0-8" href="#karing-install-karing-on-linux-__codelineno-0-8"></a>
-</span><span id="__span-0-9"><a id="__codelineno-0-9" name="__codelineno-0-9" href="#karing-install-karing-on-linux-__codelineno-0-9"></a>curl<span class="w"> </span>-L<span class="w"> </span>--output<span class="w">  </span>/tmp/karing_1.2.22.2502_linux_amd64.deb<span class="w">  </span>https://github.tbap.top/https://github.com/KaringX/karing/releases/download/v1.2.22.2502/karing_1.2.22.2502_linux_amd64.deb
+</span><span id="__span-0-9"><a id="__codelineno-0-9" name="__codelineno-0-9" href="#karing-install-karing-on-linux-__codelineno-0-9"></a>curl<span class="w"> </span>-A<span class="w"> </span><span class="s2">"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36"</span><span class="w"> </span>-L<span class="w"> </span>--output<span class="w">  </span>/tmp/karing_1.2.22.2502_linux_amd64.deb<span class="w">  </span>https://github.tbap.top/https://github.com/KaringX/karing/releases/download/v1.2.22.2502/karing_1.2.22.2502_linux_amd64.deb
 </span><span id="__span-0-10"><a id="__codelineno-0-10" name="__codelineno-0-10" href="#karing-install-karing-on-linux-__codelineno-0-10"></a>apt-get<span class="w"> </span>install<span class="w"> </span>-y<span class="w">  </span>/tmp/karing_1.2.22.2502_linux_amd64.deb
 </span></code></pre></div>
 <h2 id="karing-install-karing-on-linux-3-karing">3. 启动 Karing<a class="headerlink" href="#karing-install-karing-on-linux-3-karing" title="Permanent link">¶</a></h2>
@@ -6886,23 +6928,23 @@ Jan 30 23:36:48 server-0hrxrx.novalocal sing-box[3807]: FATAL[0000] to continuin
 </thead>
 <tbody>
 <tr>
-<td><a href="https://github.com/2dust/v2rayNG/releases/download/2.2.5/v2rayNG_2.2.5_arm64-v8a.apk">v2rayNG arm64-v8a</a></td>
+<td><a href="https://github.tbap.top/https://github.com/2dust/v2rayNG/releases/download/2.2.5/v2rayNG_2.2.5_arm64-v8a.apk">v2rayNG arm64-v8a</a></td>
 <td>当前主流 Android 手机和平板，推荐优先选择</td>
 </tr>
 <tr>
-<td><a href="https://github.com/2dust/v2rayNG/releases/download/2.2.5/v2rayNG_2.2.5_armeabi-v7a.apk">v2rayNG armeabi-v7a</a></td>
+<td><a href="https://github.tbap.top/https://github.com/2dust/v2rayNG/releases/download/2.2.5/v2rayNG_2.2.5_armeabi-v7a.apk">v2rayNG armeabi-v7a</a></td>
 <td>老旧 32 位 ARM 手机</td>
 </tr>
 <tr>
-<td><a href="https://github.com/2dust/v2rayNG/releases/download/2.2.5/v2rayNG_2.2.5_x86.apk">v2rayNG x86</a></td>
+<td><a href="https://github.tbap.top/https://github.com/2dust/v2rayNG/releases/download/2.2.5/v2rayNG_2.2.5_x86.apk">v2rayNG x86</a></td>
 <td>Intel 架构 Android 模拟器或少部分设备</td>
 </tr>
 <tr>
-<td><a href="https://github.com/2dust/v2rayNG/releases/download/2.2.5/v2rayNG_2.2.5_x86_64.apk">v2rayNG x86_64</a></td>
+<td><a href="https://github.tbap.top/https://github.com/2dust/v2rayNG/releases/download/2.2.5/v2rayNG_2.2.5_x86_64.apk">v2rayNG x86_64</a></td>
 <td>64 位 Intel Android 模拟器或部分电视设备</td>
 </tr>
 <tr>
-<td><a href="https://github.com/2dust/v2rayNG/releases/download/2.2.5/v2rayNG_2.2.5_universal.apk">v2rayNG universal</a></td>
+<td><a href="https://github.tbap.top/https://github.com/2dust/v2rayNG/releases/download/2.2.5/v2rayNG_2.2.5_universal.apk">v2rayNG universal</a></td>
 <td>通用版本，兼容多种架构，但文件体积较大</td>
 </tr>
 </tbody>
@@ -6916,7 +6958,7 @@ Jan 30 23:36:48 server-0hrxrx.novalocal sing-box[3807]: FATAL[0000] to continuin
 </ul>
 <p>如果不确定自己的设备架构，也可以选择 <code>universal.apk</code> 通用版本，它兼容更多设备，但安装包体积会更大。</p>
 <h2 id="v2ray-v2rayng-install-3-v2rayng">3. 安装 v2rayNG<a class="headerlink" href="#v2ray-v2rayng-install-3-v2rayng" title="Permanent link">¶</a></h2>
-<p>在本文中我们使用 <a href="https://github.com/2dust/v2rayNG/releases/download/2.2.5/v2rayNG_2.2.5_universal.apk">v2rayNG_2.2.5_universal.apk</a> 安装包为例分别讲解如何在 Android 手机操作系统上安装 v2rayNG。</p>
+<p>在本文中我们使用 <a href="https://github.tbap.top/https://github.com/2dust/v2rayNG/releases/download/2.2.5/v2rayNG_2.2.5_universal.apk">v2rayNG_2.2.5_universal.apk</a> 安装包为例分别讲解如何在 Android 手机操作系统上安装 v2rayNG。</p>
 <p>下载完后获得文件为 v2rayNG_x.x.x.apk 文件，其中后缀 .apk 为安卓系统的安装包，x.x.x 代表版本号，然后点击安装即可。</p>
 <blockquote>
 <p>目前很多品牌的手机都试图阻碍从非应用商店下载的软件安装，选择忽略提示信息，直接往下进行即可。</p>
@@ -8929,7 +8971,7 @@ https://ssrv2ray.xyz/posts/8c826425.html
 </blockquote>
 <h2 id="diy-nodes-ss-on-sing-box-3">3. 设置密码<a class="headerlink" href="#diy-nodes-ss-on-sing-box-3" title="Permanent link">¶</a></h2>
 <h3 id="diy-nodes-ss-on-sing-box-31-ss">3.1. 如何生成 SS 密码<a class="headerlink" href="#diy-nodes-ss-on-sing-box-31-ss" title="Permanent link">¶</a></h3>
-<p>在 sing-box 中，可以直接使用 CLI 生成 Shadowsocks 密钥（密码），尤其是 SS 2022 需要使用固定长度的随机密钥，而不是普通字符串密码。</p>
+<p>在 sing-box 中，可以直接使用 CLI(命令行) 生成 Shadowsocks 密钥（密码），尤其是 SS 2022 需要使用固定长度的随机密钥，而不是普通字符串密码。</p>
 <p>sing-box 提供内置生成工具:</p>
 <div class="language-bash highlight"><pre><span></span><code><span id="__span-4-1"><a id="__codelineno-4-1" name="__codelineno-4-1" href="#diy-nodes-ss-on-sing-box-__codelineno-4-1"></a>sing-box<span class="w"> </span>generate<span class="w"> </span>rand<span class="w"> </span>--base64<span class="w"> </span><span class="m">16</span>
 </span><span id="__span-4-2"><a id="__codelineno-4-2" name="__codelineno-4-2" href="#diy-nodes-ss-on-sing-box-__codelineno-4-2"></a>
@@ -9659,7 +9701,7 @@ Jan 30 23:36:48 server-0hrxrx.novalocal sing-box[3807]: FATAL[0000] to continuin
 <h2 id="diy-nodes-anytls-on-sing-box-8">8. 测试<a class="headerlink" href="#diy-nodes-anytls-on-sing-box-8" title="Permanent link">¶</a></h2>
 <p>V2rayN 测试，将以下连接字符串中域名替换成真实域名，粘贴到 v2rayN 节点分组，然后测试节点真连接延迟：</p>
 <p>连接字符串： <code>anytls://71a636a6-974d-4454-8653-4cc332a9cd3e@anytls.example.top:8443?security=tls&amp;sni=anytls.example.top&amp;type=tcp#anytls-node</code></p>
-<p>如果使用 clash 系列客户端, 可以将以下配置中的 hy2.example.top 替换成真实域名， 导入到客户端进行测试：</p>
+<p>如果使用 clash 系列客户端, 可以将以下配置中的 anytls.example.top 替换成真实域名， 导入到客户端进行测试：</p>
 <div class="language-yaml highlight"><pre><span></span><code><span id="__span-10-1"><a id="__codelineno-10-1" name="__codelineno-10-1" href="#diy-nodes-anytls-on-sing-box-__codelineno-10-1"></a><span class="nt">mixed-port</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">7890</span>
 </span><span id="__span-10-2"><a id="__codelineno-10-2" name="__codelineno-10-2" href="#diy-nodes-anytls-on-sing-box-__codelineno-10-2"></a><span class="nt">allow-lan</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">true</span>
 </span><span id="__span-10-3"><a id="__codelineno-10-3" name="__codelineno-10-3" href="#diy-nodes-anytls-on-sing-box-__codelineno-10-3"></a><span class="nt">bind-address</span><span class="p">:</span><span class="w"> </span><span class="s">'*'</span>
@@ -9994,7 +10036,233 @@ Jan 30 23:36:48 server-0hrxrx.novalocal sing-box[3807]: FATAL[0000] to continuin
 <p>打开浏览器检查是否能科学上网。如果出现任何错误，在客户端会有错误日志打印出来，服务端使用<code>journalctl -u sing-box -f</code> 查看日志。</p>
 <h2 id="diy-nodes-anytls-reality-on-sing-box-10">10. 参考资料<a class="headerlink" href="#diy-nodes-anytls-reality-on-sing-box-10" title="Permanent link">¶</a></h2>
 <p><a href="https://www.youtube.com/watch?v=AmA37gOaqOs">AnyTLS+Reality+SingBox节点搭建教程</a></p>
-<p><a href="https://github.com/kzlgithub/sbyt7">AnyTLS+Reality+SingBox节点搭建教程</a></p></body></html></section></section></div><style>.print-site-enumerate-headings #index > h1:before { content: '1 ' }
+<p><a href="https://github.com/kzlgithub/sbyt7">AnyTLS+Reality+SingBox节点搭建教程</a></p></body></html></section><section class="print-page" id="diy-nodes-trojan-on-sing-box" heading-number="12.6"><h1 id="diy-nodes-trojan-on-sing-box-diy-nodes-trojan-on-sing-box">使用 sing-box 搭建 Trojan 节点</h1><html><head>
+        <script type="text/javascript">
+        document.addEventListener('DOMContentLoaded', function () {
+            remove_material_navigation();remove_mkdocs_theme_navigation();
+        })
+        </script>
+        </head><body><p>sing-box 是一个开源的、跨平台的通用代理与网络转发工具，常用于科学上网、流量分流、透明代理、流媒体解锁和多协议代理服务部署。它可以看作是新一代的高性能代理核心之一，设计目标是高性能、模块化、可扩展。它可以：</p>
+<ul>
+<li>
+<p>作为代理客户端使用</p>
+</li>
+<li>
+<p>作为代理服务器部署</p>
+</li>
+<li>
+<p>做透明代理网关</p>
+</li>
+<li>
+<p>实现分流策略</p>
+</li>
+<li>
+<p>解锁流媒体</p>
+</li>
+<li>
+<p>构建家庭或服务器网络出口</p>
+</li>
+</ul>
+<p>本文主要介绍如何使用 sing-box 作为代理服务器，并部署一个 Trojan 节点。</p>
+<h2 id="diy-nodes-trojan-on-sing-box-1">1. 准备工作<a class="headerlink" href="#diy-nodes-trojan-on-sing-box-1" title="Permanent link">¶</a></h2>
+<ul>
+<li>
+<p>海外 VPS 一台安装好主流的操作系统 （Almalinux 8+、Ubuntu 16+、Debian 8+）</p>
+</li>
+<li>
+<p>域名一个</p>
+</li>
+<li>
+<p>DNS 指向 VPS IP</p>
+</li>
+<li>
+<p>80 端口开放，并且未被占用 （用于申请证书）</p>
+</li>
+</ul>
+<p>本教程使用的是一台<a href="https://hostvds.com/?affiliate_uuid=4dc97e32-b519-48b2-8e7e-c869cdf7948e">Hostvds VPS</a> 和 一个<a href="https://www.namesilo.com/pricing?rid=5d23d49ag">NameSilo DNS</a></p>
+<ul>
+<li>配置：2 vCore 4 GB RAM (3.99$)</li>
+<li>域名： .top 域名 (1.88$)</li>
+<li>操作系统： Almalinux 9</li>
+</ul>
+<p>域名解析：</p>
+<div class="language-bash highlight"><pre><span></span><code><span id="__span-0-1"><a id="__codelineno-0-1" name="__codelineno-0-1" href="#diy-nodes-trojan-on-sing-box-__codelineno-0-1"></a>配置<span class="w"> </span>A<span class="w"> </span>记录:
+</span><span id="__span-0-2"><a id="__codelineno-0-2" name="__codelineno-0-2" href="#diy-nodes-trojan-on-sing-box-__codelineno-0-2"></a>
+</span><span id="__span-0-3"><a id="__codelineno-0-3" name="__codelineno-0-3" href="#diy-nodes-trojan-on-sing-box-__codelineno-0-3"></a>trojan.example.top<span class="w"> </span>-&gt;<span class="w"> </span><span class="m">1</span>.2.3.4<span class="o">(</span>服务器的<span class="w"> </span>ip<span class="w"> </span>地址<span class="o">)</span>
+</span></code></pre></div>
+<h2 id="diy-nodes-trojan-on-sing-box-2-sing-box">2. 安装 sing-box<a class="headerlink" href="#diy-nodes-trojan-on-sing-box-2-sing-box" title="Permanent link">¶</a></h2>
+<p>这里以 Redhat 系列发行版为例，更多平台安装方式，请参考 sing-box 官方文档，或之前讲 sing-box 作为代理客户端教程中 sing-box 安装部分。</p>
+<p>对于 Redhat 系列发行版（Centos, Fedora, AlmaLinux, Rocky Linux 等）</p>
+<div class="language-bash highlight"><pre><span></span><code><span id="__span-1-1"><a id="__codelineno-1-1" name="__codelineno-1-1" href="#diy-nodes-trojan-on-sing-box-__codelineno-1-1"></a><span class="c1"># 向 DNF 添加 sing-box 官方软件仓库</span>
+</span><span id="__span-1-2"><a id="__codelineno-1-2" name="__codelineno-1-2" href="#diy-nodes-trojan-on-sing-box-__codelineno-1-2"></a><span class="c1"># 这样系统就可以从该仓库获取 sing-box 软件包</span>
+</span><span id="__span-1-3"><a id="__codelineno-1-3" name="__codelineno-1-3" href="#diy-nodes-trojan-on-sing-box-__codelineno-1-3"></a>sudo<span class="w"> </span>dnf<span class="w"> </span>config-manager<span class="w"> </span>addrepo<span class="w"> </span>--add-repo<span class="o">=</span>https://sing-box.app/sing-box.repo
+</span><span id="__span-1-4"><a id="__codelineno-1-4" name="__codelineno-1-4" href="#diy-nodes-trojan-on-sing-box-__codelineno-1-4"></a>
+</span><span id="__span-1-5"><a id="__codelineno-1-5" name="__codelineno-1-5" href="#diy-nodes-trojan-on-sing-box-__codelineno-1-5"></a><span class="c1"># 从指定网址下载并导入 sing-box 官方的 GPG 公钥</span>
+</span><span id="__span-1-6"><a id="__codelineno-1-6" name="__codelineno-1-6" href="#diy-nodes-trojan-on-sing-box-__codelineno-1-6"></a><span class="c1"># 用于验证软件包签名，防止安装被篡改的软件</span>
+</span><span id="__span-1-7"><a id="__codelineno-1-7" name="__codelineno-1-7" href="#diy-nodes-trojan-on-sing-box-__codelineno-1-7"></a>sudo<span class="w"> </span>rpm<span class="w"> </span>--import<span class="w"> </span>https://sing-box.app/gpg.key
+</span><span id="__span-1-8"><a id="__codelineno-1-8" name="__codelineno-1-8" href="#diy-nodes-trojan-on-sing-box-__codelineno-1-8"></a>
+</span><span id="__span-1-9"><a id="__codelineno-1-9" name="__codelineno-1-9" href="#diy-nodes-trojan-on-sing-box-__codelineno-1-9"></a><span class="c1"># 清除 DNF 的所有缓存数据（软件包缓存、仓库元数据等）</span>
+</span><span id="__span-1-10"><a id="__codelineno-1-10" name="__codelineno-1-10" href="#diy-nodes-trojan-on-sing-box-__codelineno-1-10"></a><span class="c1"># 常用于仓库更新异常或软件列表不同步时强制重新下载缓存</span>
+</span><span id="__span-1-11"><a id="__codelineno-1-11" name="__codelineno-1-11" href="#diy-nodes-trojan-on-sing-box-__codelineno-1-11"></a>sudo<span class="w"> </span>dnf<span class="w"> </span>clean<span class="w"> </span>all
+</span><span id="__span-1-12"><a id="__codelineno-1-12" name="__codelineno-1-12" href="#diy-nodes-trojan-on-sing-box-__codelineno-1-12"></a>
+</span><span id="__span-1-13"><a id="__codelineno-1-13" name="__codelineno-1-13" href="#diy-nodes-trojan-on-sing-box-__codelineno-1-13"></a><span class="c1"># 更新本地软件仓库缓存</span>
+</span><span id="__span-1-14"><a id="__codelineno-1-14" name="__codelineno-1-14" href="#diy-nodes-trojan-on-sing-box-__codelineno-1-14"></a><span class="c1"># 让系统读取刚添加的仓库中的软件列表</span>
+</span><span id="__span-1-15"><a id="__codelineno-1-15" name="__codelineno-1-15" href="#diy-nodes-trojan-on-sing-box-__codelineno-1-15"></a>sudo<span class="w"> </span>dnf<span class="w"> </span>makecache
+</span><span id="__span-1-16"><a id="__codelineno-1-16" name="__codelineno-1-16" href="#diy-nodes-trojan-on-sing-box-__codelineno-1-16"></a>
+</span><span id="__span-1-17"><a id="__codelineno-1-17" name="__codelineno-1-17" href="#diy-nodes-trojan-on-sing-box-__codelineno-1-17"></a><span class="c1"># 安装 sing-box</span>
+</span><span id="__span-1-18"><a id="__codelineno-1-18" name="__codelineno-1-18" href="#diy-nodes-trojan-on-sing-box-__codelineno-1-18"></a><span class="c1"># -y 表示自动确认安装过程中的提示</span>
+</span><span id="__span-1-19"><a id="__codelineno-1-19" name="__codelineno-1-19" href="#diy-nodes-trojan-on-sing-box-__codelineno-1-19"></a>sudo<span class="w"> </span>dnf<span class="w"> </span>install<span class="w"> </span>-y<span class="w"> </span>sing-box
+</span><span id="__span-1-20"><a id="__codelineno-1-20" name="__codelineno-1-20" href="#diy-nodes-trojan-on-sing-box-__codelineno-1-20"></a>
+</span><span id="__span-1-21"><a id="__codelineno-1-21" name="__codelineno-1-21" href="#diy-nodes-trojan-on-sing-box-__codelineno-1-21"></a><span class="c1"># 确认版本</span>
+</span><span id="__span-1-22"><a id="__codelineno-1-22" name="__codelineno-1-22" href="#diy-nodes-trojan-on-sing-box-__codelineno-1-22"></a>sing-box<span class="w"> </span>version
+</span><span id="__span-1-23"><a id="__codelineno-1-23" name="__codelineno-1-23" href="#diy-nodes-trojan-on-sing-box-__codelineno-1-23"></a>
+</span><span id="__span-1-24"><a id="__codelineno-1-24" name="__codelineno-1-24" href="#diy-nodes-trojan-on-sing-box-__codelineno-1-24"></a><span class="c1"># 设置为开机自启动并立即启动 sing-box</span>
+</span><span id="__span-1-25"><a id="__codelineno-1-25" name="__codelineno-1-25" href="#diy-nodes-trojan-on-sing-box-__codelineno-1-25"></a>sudo<span class="w"> </span>systemctl<span class="w"> </span><span class="nb">enable</span><span class="w"> </span>--now<span class="w"> </span>sing-box.service
+</span><span id="__span-1-26"><a id="__codelineno-1-26" name="__codelineno-1-26" href="#diy-nodes-trojan-on-sing-box-__codelineno-1-26"></a>
+</span><span id="__span-1-27"><a id="__codelineno-1-27" name="__codelineno-1-27" href="#diy-nodes-trojan-on-sing-box-__codelineno-1-27"></a><span class="c1"># 查看服务状态</span>
+</span><span id="__span-1-28"><a id="__codelineno-1-28" name="__codelineno-1-28" href="#diy-nodes-trojan-on-sing-box-__codelineno-1-28"></a>systemctl<span class="w"> </span>status<span class="w"> </span>sing-box.service
+</span><span id="__span-1-29"><a id="__codelineno-1-29" name="__codelineno-1-29" href="#diy-nodes-trojan-on-sing-box-__codelineno-1-29"></a>
+</span><span id="__span-1-30"><a id="__codelineno-1-30" name="__codelineno-1-30" href="#diy-nodes-trojan-on-sing-box-__codelineno-1-30"></a><span class="c1"># 如果启动过程中出现任何错误，查看日志并进行修复</span>
+</span><span id="__span-1-31"><a id="__codelineno-1-31" name="__codelineno-1-31" href="#diy-nodes-trojan-on-sing-box-__codelineno-1-31"></a>journalctl<span class="w"> </span>-u<span class="w"> </span>sing-box
+</span></code></pre></div>
+<blockquote>
+<p>如何出现以下错误，需要在sing-box.service service区块添加 Environment="ENABLE_DEPRECATED_SPECIAL_OUTBOUNDS=true" 或者将配置文件中 /etc/sing-box/config.json
+中 outbounds 中dns-out部分删除</p>
+</blockquote>
+<div class="language-json highlight"><pre><span></span><code><span id="__span-2-1"><a id="__codelineno-2-1" name="__codelineno-2-1" href="#diy-nodes-trojan-on-sing-box-__codelineno-2-1"></a><span class="p">{</span>
+</span><span id="__span-2-2"><a id="__codelineno-2-2" name="__codelineno-2-2" href="#diy-nodes-trojan-on-sing-box-__codelineno-2-2"></a><span class="w"> </span><span class="nt">"type"</span><span class="p">:</span><span class="w"> </span><span class="s2">"dns"</span><span class="p">,</span>
+</span><span id="__span-2-3"><a id="__codelineno-2-3" name="__codelineno-2-3" href="#diy-nodes-trojan-on-sing-box-__codelineno-2-3"></a><span class="w">  </span><span class="nt">"tag"</span><span class="p">:</span><span class="w"> </span><span class="s2">"dns-out"</span>
+</span><span id="__span-2-4"><a id="__codelineno-2-4" name="__codelineno-2-4" href="#diy-nodes-trojan-on-sing-box-__codelineno-2-4"></a><span class="p">}</span>
+</span></code></pre></div>
+<blockquote>
+<p>Jan 30 23:36:48 server-0hrxrx.novalocal sing-box[3807]: ERROR[0000] legacy special outbounds is deprecated in sing-box 1.11.0 and will be removed in sing-box 1.
+Jan 30 23:36:48 server-0hrxrx.novalocal sing-box[3807]: FATAL[0000] to continuing using this feature, set environment variable ENABLE_DEPRECATED_SPECIAL_OUTBOUNDS=true</p>
+</blockquote>
+<h2 id="diy-nodes-trojan-on-sing-box-3-tls">3. 准备 TLS 证书<a class="headerlink" href="#diy-nodes-trojan-on-sing-box-3-tls" title="Permanent link">¶</a></h2>
+<p>Any 默认情况下是需要 TLS</p>
+<p>安装 Certbot</p>
+<div class="language-bash highlight"><pre><span></span><code><span id="__span-3-1"><a id="__codelineno-3-1" name="__codelineno-3-1" href="#diy-nodes-trojan-on-sing-box-__codelineno-3-1"></a>sudo<span class="w"> </span>dnf<span class="w"> </span>install<span class="w"> </span>-y<span class="w"> </span>certbot
+</span></code></pre></div>
+<p>申请证书：</p>
+<div class="language-bash highlight"><pre><span></span><code><span id="__span-4-1"><a id="__codelineno-4-1" name="__codelineno-4-1" href="#diy-nodes-trojan-on-sing-box-__codelineno-4-1"></a><span class="c1"># 如果开启, 需放行80端口</span>
+</span><span id="__span-4-2"><a id="__codelineno-4-2" name="__codelineno-4-2" href="#diy-nodes-trojan-on-sing-box-__codelineno-4-2"></a>sudo<span class="w"> </span>firewall-cmd<span class="w"> </span>--add-port<span class="o">=</span><span class="m">80</span>/tcp<span class="w"> </span>--permanent
+</span><span id="__span-4-3"><a id="__codelineno-4-3" name="__codelineno-4-3" href="#diy-nodes-trojan-on-sing-box-__codelineno-4-3"></a>sudo<span class="w"> </span>firewall-cmd<span class="w"> </span>--reload
+</span><span id="__span-4-4"><a id="__codelineno-4-4" name="__codelineno-4-4" href="#diy-nodes-trojan-on-sing-box-__codelineno-4-4"></a>
+</span><span id="__span-4-5"><a id="__codelineno-4-5" name="__codelineno-4-5" href="#diy-nodes-trojan-on-sing-box-__codelineno-4-5"></a><span class="c1"># 申请证书：这里使用webroot方式申请，电子邮件地址（用于紧急续签及安全通知）</span>
+</span><span id="__span-4-6"><a id="__codelineno-4-6" name="__codelineno-4-6" href="#diy-nodes-trojan-on-sing-box-__codelineno-4-6"></a>sudo<span class="w"> </span>certbot<span class="w"> </span>certonly<span class="w"> </span>--standalone<span class="w"> </span>--domain<span class="w"> </span>trojan.example.top<span class="w"> </span>-m<span class="w"> </span>your_email_address<span class="w"> </span>--agree-tos
+</span></code></pre></div>
+<blockquote>
+<p>证书通常保存在 /etc/letsencrypt/live/trojan.example.top/ 目录下, 目录内包括：fullchain.pem （证书）、 privkey.pem（私钥） 、 cert.pem、 chain.pem，通常只需要：fullchain.pem 和 privkey.pem</p>
+</blockquote>
+<h2 id="diy-nodes-trojan-on-sing-box-4-anytls">4. 配置 AnyTLS 代理服务器<a class="headerlink" href="#diy-nodes-trojan-on-sing-box-4-anytls" title="Permanent link">¶</a></h2>
+<p>参考以下配置替换其中的域名、端口、uuid、密码，然后放入/etc/sing-box/config.json，一个简单的 Trojan 节点就配置完成了。</p>
+<blockquote>
+<p>sing-box提供了uuid生成工具 <code>sing-box generate uuid</code></p>
+</blockquote>
+<div class="language-json highlight"><pre><span></span><code><span id="__span-5-1"><a id="__codelineno-5-1" name="__codelineno-5-1" href="#diy-nodes-trojan-on-sing-box-__codelineno-5-1"></a><span class="p">{</span>
+</span><span id="__span-5-2"><a id="__codelineno-5-2" name="__codelineno-5-2" href="#diy-nodes-trojan-on-sing-box-__codelineno-5-2"></a><span class="w">  </span><span class="nt">"log"</span><span class="p">:</span><span class="w"> </span><span class="p">{</span>
+</span><span id="__span-5-3"><a id="__codelineno-5-3" name="__codelineno-5-3" href="#diy-nodes-trojan-on-sing-box-__codelineno-5-3"></a><span class="w">    </span><span class="nt">"level"</span><span class="p">:</span><span class="w"> </span><span class="s2">"info"</span>
+</span><span id="__span-5-4"><a id="__codelineno-5-4" name="__codelineno-5-4" href="#diy-nodes-trojan-on-sing-box-__codelineno-5-4"></a><span class="w">  </span><span class="p">},</span>
+</span><span id="__span-5-5"><a id="__codelineno-5-5" name="__codelineno-5-5" href="#diy-nodes-trojan-on-sing-box-__codelineno-5-5"></a><span class="w">  </span><span class="nt">"dns"</span><span class="p">:</span><span class="w"> </span><span class="p">{</span>
+</span><span id="__span-5-6"><a id="__codelineno-5-6" name="__codelineno-5-6" href="#diy-nodes-trojan-on-sing-box-__codelineno-5-6"></a><span class="w">    </span><span class="nt">"servers"</span><span class="p">:</span><span class="w"> </span><span class="p">[</span>
+</span><span id="__span-5-7"><a id="__codelineno-5-7" name="__codelineno-5-7" href="#diy-nodes-trojan-on-sing-box-__codelineno-5-7"></a><span class="w">      </span><span class="p">{</span>
+</span><span id="__span-5-8"><a id="__codelineno-5-8" name="__codelineno-5-8" href="#diy-nodes-trojan-on-sing-box-__codelineno-5-8"></a><span class="w">        </span><span class="nt">"type"</span><span class="p">:</span><span class="w"> </span><span class="s2">"tls"</span><span class="p">,</span>
+</span><span id="__span-5-9"><a id="__codelineno-5-9" name="__codelineno-5-9" href="#diy-nodes-trojan-on-sing-box-__codelineno-5-9"></a><span class="w">        </span><span class="nt">"tag"</span><span class="p">:</span><span class="w"> </span><span class="s2">"google"</span><span class="p">,</span>
+</span><span id="__span-5-10"><a id="__codelineno-5-10" name="__codelineno-5-10" href="#diy-nodes-trojan-on-sing-box-__codelineno-5-10"></a><span class="w">        </span><span class="nt">"server"</span><span class="p">:</span><span class="w"> </span><span class="s2">"8.8.8.8"</span>
+</span><span id="__span-5-11"><a id="__codelineno-5-11" name="__codelineno-5-11" href="#diy-nodes-trojan-on-sing-box-__codelineno-5-11"></a><span class="w">      </span><span class="p">}</span>
+</span><span id="__span-5-12"><a id="__codelineno-5-12" name="__codelineno-5-12" href="#diy-nodes-trojan-on-sing-box-__codelineno-5-12"></a><span class="w">    </span><span class="p">]</span>
+</span><span id="__span-5-13"><a id="__codelineno-5-13" name="__codelineno-5-13" href="#diy-nodes-trojan-on-sing-box-__codelineno-5-13"></a><span class="w">  </span><span class="p">},</span>
+</span><span id="__span-5-14"><a id="__codelineno-5-14" name="__codelineno-5-14" href="#diy-nodes-trojan-on-sing-box-__codelineno-5-14"></a><span class="w">  </span><span class="nt">"inbounds"</span><span class="p">:</span><span class="w"> </span><span class="p">[</span>
+</span><span id="__span-5-15"><a id="__codelineno-5-15" name="__codelineno-5-15" href="#diy-nodes-trojan-on-sing-box-__codelineno-5-15"></a><span class="w">    </span><span class="p">{</span>
+</span><span id="__span-5-16"><a id="__codelineno-5-16" name="__codelineno-5-16" href="#diy-nodes-trojan-on-sing-box-__codelineno-5-16"></a><span class="w">        </span><span class="nt">"type"</span><span class="p">:</span><span class="w"> </span><span class="s2">"trojan"</span><span class="p">,</span>
+</span><span id="__span-5-17"><a id="__codelineno-5-17" name="__codelineno-5-17" href="#diy-nodes-trojan-on-sing-box-__codelineno-5-17"></a><span class="w">        </span><span class="nt">"tag"</span><span class="p">:</span><span class="w"> </span><span class="s2">"trojan-in"</span><span class="p">,</span>
+</span><span id="__span-5-18"><a id="__codelineno-5-18" name="__codelineno-5-18" href="#diy-nodes-trojan-on-sing-box-__codelineno-5-18"></a>
+</span><span id="__span-5-19"><a id="__codelineno-5-19" name="__codelineno-5-19" href="#diy-nodes-trojan-on-sing-box-__codelineno-5-19"></a><span class="w">        </span><span class="nt">"listen"</span><span class="p">:</span><span class="w"> </span><span class="s2">"::"</span><span class="p">,</span>
+</span><span id="__span-5-20"><a id="__codelineno-5-20" name="__codelineno-5-20" href="#diy-nodes-trojan-on-sing-box-__codelineno-5-20"></a><span class="w">        </span><span class="nt">"listen_port"</span><span class="p">:</span><span class="w"> </span><span class="mi">8443</span><span class="p">,</span>
+</span><span id="__span-5-21"><a id="__codelineno-5-21" name="__codelineno-5-21" href="#diy-nodes-trojan-on-sing-box-__codelineno-5-21"></a>
+</span><span id="__span-5-22"><a id="__codelineno-5-22" name="__codelineno-5-22" href="#diy-nodes-trojan-on-sing-box-__codelineno-5-22"></a><span class="w">        </span><span class="nt">"users"</span><span class="p">:</span><span class="w"> </span><span class="p">[</span>
+</span><span id="__span-5-23"><a id="__codelineno-5-23" name="__codelineno-5-23" href="#diy-nodes-trojan-on-sing-box-__codelineno-5-23"></a><span class="w">          </span><span class="p">{</span>
+</span><span id="__span-5-24"><a id="__codelineno-5-24" name="__codelineno-5-24" href="#diy-nodes-trojan-on-sing-box-__codelineno-5-24"></a><span class="w">            </span><span class="nt">"name"</span><span class="p">:</span><span class="w"> </span><span class="s2">"sekai"</span><span class="p">,</span>
+</span><span id="__span-5-25"><a id="__codelineno-5-25" name="__codelineno-5-25" href="#diy-nodes-trojan-on-sing-box-__codelineno-5-25"></a><span class="w">            </span><span class="nt">"password"</span><span class="p">:</span><span class="w"> </span><span class="s2">"f82f60a2-c25b-4d56-81f5-29234e148581"</span>
+</span><span id="__span-5-26"><a id="__codelineno-5-26" name="__codelineno-5-26" href="#diy-nodes-trojan-on-sing-box-__codelineno-5-26"></a><span class="w">          </span><span class="p">}</span>
+</span><span id="__span-5-27"><a id="__codelineno-5-27" name="__codelineno-5-27" href="#diy-nodes-trojan-on-sing-box-__codelineno-5-27"></a><span class="w">        </span><span class="p">],</span>
+</span><span id="__span-5-28"><a id="__codelineno-5-28" name="__codelineno-5-28" href="#diy-nodes-trojan-on-sing-box-__codelineno-5-28"></a><span class="w">        </span><span class="nt">"tls"</span><span class="p">:</span><span class="w"> </span><span class="p">{</span>
+</span><span id="__span-5-29"><a id="__codelineno-5-29" name="__codelineno-5-29" href="#diy-nodes-trojan-on-sing-box-__codelineno-5-29"></a><span class="w">            </span><span class="nt">"enabled"</span><span class="p">:</span><span class="w"> </span><span class="kc">true</span><span class="p">,</span>
+</span><span id="__span-5-30"><a id="__codelineno-5-30" name="__codelineno-5-30" href="#diy-nodes-trojan-on-sing-box-__codelineno-5-30"></a><span class="w">            </span><span class="nt">"server_name"</span><span class="p">:</span><span class="w"> </span><span class="s2">"trojan.example.top"</span><span class="p">,</span>
+</span><span id="__span-5-31"><a id="__codelineno-5-31" name="__codelineno-5-31" href="#diy-nodes-trojan-on-sing-box-__codelineno-5-31"></a><span class="w">            </span><span class="nt">"certificate_path"</span><span class="p">:</span><span class="w"> </span><span class="s2">"/etc/letsencrypt/live/trojan.example.top/fullchain.pem"</span><span class="p">,</span>
+</span><span id="__span-5-32"><a id="__codelineno-5-32" name="__codelineno-5-32" href="#diy-nodes-trojan-on-sing-box-__codelineno-5-32"></a><span class="w">            </span><span class="nt">"key_path"</span><span class="p">:</span><span class="w"> </span><span class="s2">"/etc/letsencrypt/live/trojan.example.top/privkey.pem"</span>
+</span><span id="__span-5-33"><a id="__codelineno-5-33" name="__codelineno-5-33" href="#diy-nodes-trojan-on-sing-box-__codelineno-5-33"></a><span class="w">        </span><span class="p">},</span>
+</span><span id="__span-5-34"><a id="__codelineno-5-34" name="__codelineno-5-34" href="#diy-nodes-trojan-on-sing-box-__codelineno-5-34"></a>
+</span><span id="__span-5-35"><a id="__codelineno-5-35" name="__codelineno-5-35" href="#diy-nodes-trojan-on-sing-box-__codelineno-5-35"></a><span class="w">        </span><span class="nt">"fallback"</span><span class="p">:</span><span class="w"> </span><span class="p">{</span>
+</span><span id="__span-5-36"><a id="__codelineno-5-36" name="__codelineno-5-36" href="#diy-nodes-trojan-on-sing-box-__codelineno-5-36"></a><span class="w">            </span><span class="nt">"server"</span><span class="p">:</span><span class="w"> </span><span class="s2">"127.0.0.1"</span><span class="p">,</span>
+</span><span id="__span-5-37"><a id="__codelineno-5-37" name="__codelineno-5-37" href="#diy-nodes-trojan-on-sing-box-__codelineno-5-37"></a><span class="w">            </span><span class="nt">"server_port"</span><span class="p">:</span><span class="w"> </span><span class="mi">8080</span>
+</span><span id="__span-5-38"><a id="__codelineno-5-38" name="__codelineno-5-38" href="#diy-nodes-trojan-on-sing-box-__codelineno-5-38"></a><span class="w">        </span><span class="p">}</span>
+</span><span id="__span-5-39"><a id="__codelineno-5-39" name="__codelineno-5-39" href="#diy-nodes-trojan-on-sing-box-__codelineno-5-39"></a><span class="w">    </span><span class="p">}</span>
+</span><span id="__span-5-40"><a id="__codelineno-5-40" name="__codelineno-5-40" href="#diy-nodes-trojan-on-sing-box-__codelineno-5-40"></a><span class="w">  </span><span class="p">],</span>
+</span><span id="__span-5-41"><a id="__codelineno-5-41" name="__codelineno-5-41" href="#diy-nodes-trojan-on-sing-box-__codelineno-5-41"></a><span class="w">  </span><span class="nt">"outbounds"</span><span class="p">:</span><span class="w"> </span><span class="p">[</span>
+</span><span id="__span-5-42"><a id="__codelineno-5-42" name="__codelineno-5-42" href="#diy-nodes-trojan-on-sing-box-__codelineno-5-42"></a><span class="w">    </span><span class="p">{</span>
+</span><span id="__span-5-43"><a id="__codelineno-5-43" name="__codelineno-5-43" href="#diy-nodes-trojan-on-sing-box-__codelineno-5-43"></a><span class="w">      </span><span class="nt">"type"</span><span class="p">:</span><span class="w"> </span><span class="s2">"direct"</span>
+</span><span id="__span-5-44"><a id="__codelineno-5-44" name="__codelineno-5-44" href="#diy-nodes-trojan-on-sing-box-__codelineno-5-44"></a><span class="w">    </span><span class="p">}</span>
+</span><span id="__span-5-45"><a id="__codelineno-5-45" name="__codelineno-5-45" href="#diy-nodes-trojan-on-sing-box-__codelineno-5-45"></a><span class="w">  </span><span class="p">],</span>
+</span><span id="__span-5-46"><a id="__codelineno-5-46" name="__codelineno-5-46" href="#diy-nodes-trojan-on-sing-box-__codelineno-5-46"></a><span class="w">  </span><span class="nt">"route"</span><span class="p">:</span><span class="w"> </span><span class="p">{</span>
+</span><span id="__span-5-47"><a id="__codelineno-5-47" name="__codelineno-5-47" href="#diy-nodes-trojan-on-sing-box-__codelineno-5-47"></a><span class="w">    </span><span class="nt">"rules"</span><span class="p">:</span><span class="w"> </span><span class="p">[</span>
+</span><span id="__span-5-48"><a id="__codelineno-5-48" name="__codelineno-5-48" href="#diy-nodes-trojan-on-sing-box-__codelineno-5-48"></a><span class="w">      </span><span class="p">{</span>
+</span><span id="__span-5-49"><a id="__codelineno-5-49" name="__codelineno-5-49" href="#diy-nodes-trojan-on-sing-box-__codelineno-5-49"></a><span class="w">        </span><span class="nt">"port"</span><span class="p">:</span><span class="w"> </span><span class="mi">53</span><span class="p">,</span>
+</span><span id="__span-5-50"><a id="__codelineno-5-50" name="__codelineno-5-50" href="#diy-nodes-trojan-on-sing-box-__codelineno-5-50"></a><span class="w">        </span><span class="nt">"action"</span><span class="p">:</span><span class="w"> </span><span class="s2">"hijack-dns"</span>
+</span><span id="__span-5-51"><a id="__codelineno-5-51" name="__codelineno-5-51" href="#diy-nodes-trojan-on-sing-box-__codelineno-5-51"></a><span class="w">      </span><span class="p">}</span>
+</span><span id="__span-5-52"><a id="__codelineno-5-52" name="__codelineno-5-52" href="#diy-nodes-trojan-on-sing-box-__codelineno-5-52"></a><span class="w">    </span><span class="p">]</span>
+</span><span id="__span-5-53"><a id="__codelineno-5-53" name="__codelineno-5-53" href="#diy-nodes-trojan-on-sing-box-__codelineno-5-53"></a><span class="w">  </span><span class="p">}</span>
+</span><span id="__span-5-54"><a id="__codelineno-5-54" name="__codelineno-5-54" href="#diy-nodes-trojan-on-sing-box-__codelineno-5-54"></a><span class="p">}</span>
+</span></code></pre></div>
+<h2 id="diy-nodes-trojan-on-sing-box-5-udp">5. 防火墙开放 UDP 端口<a class="headerlink" href="#diy-nodes-trojan-on-sing-box-5-udp" title="Permanent link">¶</a></h2>
+<div class="language-bash highlight"><pre><span></span><code><span id="__span-6-1"><a id="__codelineno-6-1" name="__codelineno-6-1" href="#diy-nodes-trojan-on-sing-box-__codelineno-6-1"></a>firewall-cmd<span class="w"> </span>--permanent<span class="w"> </span>--add-port<span class="o">=</span><span class="m">8443</span>/tcp
+</span><span id="__span-6-2"><a id="__codelineno-6-2" name="__codelineno-6-2" href="#diy-nodes-trojan-on-sing-box-__codelineno-6-2"></a>firewall-cmd<span class="w"> </span>--reload
+</span></code></pre></div>
+<h2 id="diy-nodes-trojan-on-sing-box-6">6. 检测配置<a class="headerlink" href="#diy-nodes-trojan-on-sing-box-6" title="Permanent link">¶</a></h2>
+<div class="language-bash highlight"><pre><span></span><code><span id="__span-7-1"><a id="__codelineno-7-1" name="__codelineno-7-1" href="#diy-nodes-trojan-on-sing-box-__codelineno-7-1"></a>sing-box<span class="w"> </span>check<span class="w"> </span>-c<span class="w"> </span>/etc/sing-box/config.json
+</span></code></pre></div>
+<h2 id="diy-nodes-trojan-on-sing-box-7-sing-box">7. 重启 sing-box<a class="headerlink" href="#diy-nodes-trojan-on-sing-box-7-sing-box" title="Permanent link">¶</a></h2>
+<div class="language-bash highlight"><pre><span></span><code><span id="__span-8-1"><a id="__codelineno-8-1" name="__codelineno-8-1" href="#diy-nodes-trojan-on-sing-box-__codelineno-8-1"></a>systemctl<span class="w"> </span>restart<span class="w"> </span>sing-box
+</span></code></pre></div>
+<p>当日志中出现 <code>inbound/trojan[trojan-in]: tcp server started at [::]:8443</code> 表示 sing-box Trojan 节点监听在 8443 端口</p>
+<div class="language-bash highlight"><pre><span></span><code><span id="__span-9-1"><a id="__codelineno-9-1" name="__codelineno-9-1" href="#diy-nodes-trojan-on-sing-box-__codelineno-9-1"></a>sing-box<span class="o">[</span><span class="m">41575</span><span class="o">]</span>:<span class="w"> </span>INFO<span class="o">[</span><span class="m">0000</span><span class="o">]</span><span class="w"> </span>inbound/trojan<span class="o">[</span>trojan-in<span class="o">]</span>:<span class="w"> </span>tcp<span class="w"> </span>server<span class="w"> </span>started<span class="w"> </span>at<span class="w"> </span><span class="o">[</span>::<span class="o">]</span>:8443
+</span><span id="__span-9-2"><a id="__codelineno-9-2" name="__codelineno-9-2" href="#diy-nodes-trojan-on-sing-box-__codelineno-9-2"></a>sing-box<span class="o">[</span><span class="m">41575</span><span class="o">]</span>:<span class="w"> </span>INFO<span class="o">[</span><span class="m">0000</span><span class="o">]</span><span class="w"> </span>network:<span class="w"> </span>updated<span class="w"> </span>default<span class="w"> </span>interface<span class="w"> </span>eth0,<span class="w"> </span>index<span class="w"> </span><span class="m">2</span>
+</span><span id="__span-9-3"><a id="__codelineno-9-3" name="__codelineno-9-3" href="#diy-nodes-trojan-on-sing-box-__codelineno-9-3"></a>sing-box<span class="o">[</span><span class="m">41575</span><span class="o">]</span>:<span class="w"> </span>INFO<span class="o">[</span><span class="m">0000</span><span class="o">]</span><span class="w"> </span>sing-box<span class="w"> </span>started<span class="w"> </span><span class="o">(</span><span class="m">0</span>.01s<span class="o">)</span>
+</span></code></pre></div>
+<h2 id="diy-nodes-trojan-on-sing-box-8">8. 测试<a class="headerlink" href="#diy-nodes-trojan-on-sing-box-8" title="Permanent link">¶</a></h2>
+<p>V2rayN 测试，将以下连接字符串中域名替换成真实域名，粘贴到 v2rayN 节点分组，然后测试节点真连接延迟：</p>
+<p>连接字符串： <code>trojan://f82f60a2-c25b-4d56-81f5-29234e148581@trojan.example.top:8443?security=tls&amp;sni=trojan.example.top&amp;fp=chrome&amp;insecure=0&amp;allowInsecure=0&amp;type=tcp&amp;headerType=none#trojan-node</code></p>
+<p>如果使用 clash 系列客户端, 可以将以下配置中的 trojan.example.top 替换成真实域名， 导入到客户端进行测试：</p>
+<div class="language-yaml highlight"><pre><span></span><code><span id="__span-10-1"><a id="__codelineno-10-1" name="__codelineno-10-1" href="#diy-nodes-trojan-on-sing-box-__codelineno-10-1"></a><span class="nt">mixed-port</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">7890</span>
+</span><span id="__span-10-2"><a id="__codelineno-10-2" name="__codelineno-10-2" href="#diy-nodes-trojan-on-sing-box-__codelineno-10-2"></a><span class="nt">allow-lan</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">true</span>
+</span><span id="__span-10-3"><a id="__codelineno-10-3" name="__codelineno-10-3" href="#diy-nodes-trojan-on-sing-box-__codelineno-10-3"></a><span class="nt">bind-address</span><span class="p">:</span><span class="w"> </span><span class="s">'*'</span>
+</span><span id="__span-10-4"><a id="__codelineno-10-4" name="__codelineno-10-4" href="#diy-nodes-trojan-on-sing-box-__codelineno-10-4"></a><span class="nt">mode</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">rule</span>
+</span><span id="__span-10-5"><a id="__codelineno-10-5" name="__codelineno-10-5" href="#diy-nodes-trojan-on-sing-box-__codelineno-10-5"></a><span class="nt">log-level</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">info</span>
+</span><span id="__span-10-6"><a id="__codelineno-10-6" name="__codelineno-10-6" href="#diy-nodes-trojan-on-sing-box-__codelineno-10-6"></a><span class="nt">external-controller</span><span class="p">:</span><span class="w"> </span><span class="s">'127.0.0.1:9090'</span>
+</span><span id="__span-10-7"><a id="__codelineno-10-7" name="__codelineno-10-7" href="#diy-nodes-trojan-on-sing-box-__codelineno-10-7"></a><span class="nt">dns</span><span class="p">:</span>
+</span><span id="__span-10-8"><a id="__codelineno-10-8" name="__codelineno-10-8" href="#diy-nodes-trojan-on-sing-box-__codelineno-10-8"></a><span class="w">    </span><span class="nt">enable</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">true</span>
+</span><span id="__span-10-9"><a id="__codelineno-10-9" name="__codelineno-10-9" href="#diy-nodes-trojan-on-sing-box-__codelineno-10-9"></a><span class="w">    </span><span class="nt">ipv6</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">false</span>
+</span><span id="__span-10-10"><a id="__codelineno-10-10" name="__codelineno-10-10" href="#diy-nodes-trojan-on-sing-box-__codelineno-10-10"></a><span class="w">    </span><span class="nt">default-nameserver</span><span class="p">:</span><span class="w"> </span><span class="p p-Indicator">[</span><span class="nv">223.5.5.5</span><span class="p p-Indicator">,</span><span class="w"> </span><span class="nv">119.29.29.29</span><span class="p p-Indicator">]</span>
+</span><span id="__span-10-11"><a id="__codelineno-10-11" name="__codelineno-10-11" href="#diy-nodes-trojan-on-sing-box-__codelineno-10-11"></a><span class="w">    </span><span class="nt">enhanced-mode</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">fake-ip</span>
+</span><span id="__span-10-12"><a id="__codelineno-10-12" name="__codelineno-10-12" href="#diy-nodes-trojan-on-sing-box-__codelineno-10-12"></a><span class="w">    </span><span class="nt">fake-ip-range</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">198.18.0.1/16</span>
+</span><span id="__span-10-13"><a id="__codelineno-10-13" name="__codelineno-10-13" href="#diy-nodes-trojan-on-sing-box-__codelineno-10-13"></a><span class="w">    </span><span class="nt">use-hosts</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">true</span>
+</span><span id="__span-10-14"><a id="__codelineno-10-14" name="__codelineno-10-14" href="#diy-nodes-trojan-on-sing-box-__codelineno-10-14"></a><span class="w">    </span><span class="nt">nameserver</span><span class="p">:</span><span class="w"> </span><span class="p p-Indicator">[</span><span class="s">'https://doh.pub/dns-query'</span><span class="p p-Indicator">,</span><span class="w"> </span><span class="s">'https://dns.alidns.com/dns-query'</span><span class="p p-Indicator">]</span>
+</span><span id="__span-10-15"><a id="__codelineno-10-15" name="__codelineno-10-15" href="#diy-nodes-trojan-on-sing-box-__codelineno-10-15"></a><span class="w">    </span><span class="nt">fallback</span><span class="p">:</span><span class="w"> </span><span class="p p-Indicator">[</span><span class="s">'https://doh-pure.onedns.net/dns-query'</span><span class="p p-Indicator">,</span><span class="w"> </span><span class="s">'https://ada.openbld.net/dns-query'</span><span class="p p-Indicator">,</span><span class="w"> </span><span class="s">'https://223.5.5.5/dns-query'</span><span class="p p-Indicator">,</span><span class="w"> </span><span class="s">'https://223.6.6.6/dns-query'</span><span class="p p-Indicator">]</span>
+</span><span id="__span-10-16"><a id="__codelineno-10-16" name="__codelineno-10-16" href="#diy-nodes-trojan-on-sing-box-__codelineno-10-16"></a><span class="w">    </span><span class="nt">fallback-filter</span><span class="p">:</span><span class="w"> </span><span class="p p-Indicator">{</span><span class="nt"> geoip</span><span class="p">:</span><span class="w"> </span><span class="nv">true</span><span class="p p-Indicator">,</span><span class="nt"> ipcidr</span><span class="p">:</span><span class="w"> </span><span class="p p-Indicator">[</span><span class="nv">240.0.0.0/4</span><span class="p p-Indicator">,</span><span class="w"> </span><span class="nv">0.0.0.0/32</span><span class="p p-Indicator">]</span><span class="w"> </span><span class="p p-Indicator">}</span>
+</span><span id="__span-10-17"><a id="__codelineno-10-17" name="__codelineno-10-17" href="#diy-nodes-trojan-on-sing-box-__codelineno-10-17"></a><span class="nt">proxies</span><span class="p">:</span>
+</span><span id="__span-10-18"><a id="__codelineno-10-18" name="__codelineno-10-18" href="#diy-nodes-trojan-on-sing-box-__codelineno-10-18"></a>
+</span><span id="__span-10-19"><a id="__codelineno-10-19" name="__codelineno-10-19" href="#diy-nodes-trojan-on-sing-box-__codelineno-10-19"></a><span class="w">    </span><span class="p p-Indicator">-</span><span class="w"> </span><span class="p p-Indicator">{</span><span class="nt"> name</span><span class="p">:</span><span class="w"> </span><span class="nv">trojan-on-sing-box</span><span class="p p-Indicator">,</span><span class="nt"> type</span><span class="p">:</span><span class="w"> </span><span class="nv">trojan</span><span class="p p-Indicator">,</span><span class="nt"> server</span><span class="p">:</span><span class="w"> </span><span class="nv">trojan.example.top</span><span class="p p-Indicator">,</span><span class="nt"> port</span><span class="p">:</span><span class="w"> </span><span class="nv">8443</span><span class="p p-Indicator">,</span><span class="nt"> password</span><span class="p">:</span><span class="w"> </span><span class="nv">f82f60a2-c25b-4d56-81f5-29234e148581</span><span class="p p-Indicator">,</span><span class="nt"> udp</span><span class="p">:</span><span class="w"> </span><span class="nv">true</span><span class="p p-Indicator">,</span><span class="nt"> sni</span><span class="p">:</span><span class="w"> </span><span class="nv">trojan.example.top</span><span class="w"> </span><span class="p p-Indicator">}</span>
+</span><span id="__span-10-20"><a id="__codelineno-10-20" name="__codelineno-10-20" href="#diy-nodes-trojan-on-sing-box-__codelineno-10-20"></a>
+</span><span id="__span-10-21"><a id="__codelineno-10-21" name="__codelineno-10-21" href="#diy-nodes-trojan-on-sing-box-__codelineno-10-21"></a><span class="nt">proxy-groups</span><span class="p">:</span>
+</span><span id="__span-10-22"><a id="__codelineno-10-22" name="__codelineno-10-22" href="#diy-nodes-trojan-on-sing-box-__codelineno-10-22"></a><span class="w">    </span><span class="p p-Indicator">-</span><span class="w"> </span><span class="p p-Indicator">{</span><span class="nt"> name</span><span class="p">:</span><span class="w"> </span><span class="nv">trojan-group</span><span class="p p-Indicator">,</span><span class="nt"> type</span><span class="p">:</span><span class="w"> </span><span class="nv">select</span><span class="p p-Indicator">,</span><span class="nt"> proxies</span><span class="p">:</span><span class="w"> </span><span class="p p-Indicator">[</span><span class="s">'trojan-on-sing-box'</span><span class="p p-Indicator">],</span><span class="nt"> url</span><span class="p">:</span><span class="w"> </span><span class="s">'http://www.gstatic.com/generate_204'</span><span class="p p-Indicator">,</span><span class="nt"> interval</span><span class="p">:</span><span class="w"> </span><span class="nv">86400</span><span class="w"> </span><span class="p p-Indicator">}</span>
+</span><span id="__span-10-23"><a id="__codelineno-10-23" name="__codelineno-10-23" href="#diy-nodes-trojan-on-sing-box-__codelineno-10-23"></a><span class="w">    </span><span class="p p-Indicator">-</span><span class="w"> </span><span class="p p-Indicator">{</span><span class="nt"> name</span><span class="p">:</span><span class="w"> </span><span class="nv">自动选择</span><span class="p p-Indicator">,</span><span class="nt"> type</span><span class="p">:</span><span class="w"> </span><span class="nv">url-test</span><span class="p p-Indicator">,</span><span class="nt"> proxies</span><span class="p">:</span><span class="w"> </span><span class="p p-Indicator">[</span><span class="s">'trojan-on-sing-box'</span><span class="p p-Indicator">],</span><span class="nt"> url</span><span class="p">:</span><span class="w"> </span><span class="s">'http://www.gstatic.com/generate_204'</span><span class="p p-Indicator">,</span><span class="nt"> interval</span><span class="p">:</span><span class="w"> </span><span class="nv">86400</span><span class="w"> </span><span class="p p-Indicator">}</span>
+</span><span id="__span-10-24"><a id="__codelineno-10-24" name="__codelineno-10-24" href="#diy-nodes-trojan-on-sing-box-__codelineno-10-24"></a><span class="w">    </span><span class="p p-Indicator">-</span><span class="w"> </span><span class="p p-Indicator">{</span><span class="nt"> name</span><span class="p">:</span><span class="w"> </span><span class="nv">故障转移</span><span class="p p-Indicator">,</span><span class="nt"> type</span><span class="p">:</span><span class="w"> </span><span class="nv">fallback</span><span class="p p-Indicator">,</span><span class="nt"> proxies</span><span class="p">:</span><span class="w"> </span><span class="p p-Indicator">[</span><span class="s">'trojan-on-sing-box'</span><span class="p p-Indicator">],</span><span class="nt"> url</span><span class="p">:</span><span class="w"> </span><span class="s">'http://www.gstatic.com/generate_204'</span><span class="p p-Indicator">,</span><span class="nt"> interval</span><span class="p">:</span><span class="w"> </span><span class="nv">7200</span><span class="w"> </span><span class="p p-Indicator">}</span>
+</span><span id="__span-10-25"><a id="__codelineno-10-25" name="__codelineno-10-25" href="#diy-nodes-trojan-on-sing-box-__codelineno-10-25"></a><span class="nt">rules</span><span class="p">:</span>
+</span><span id="__span-10-26"><a id="__codelineno-10-26" name="__codelineno-10-26" href="#diy-nodes-trojan-on-sing-box-__codelineno-10-26"></a><span class="w">    </span><span class="p p-Indicator">-</span><span class="w"> </span><span class="s">'DOMAIN-SUFFIX,cn,DIRECT'</span>
+</span><span id="__span-10-27"><a id="__codelineno-10-27" name="__codelineno-10-27" href="#diy-nodes-trojan-on-sing-box-__codelineno-10-27"></a><span class="w">    </span><span class="p p-Indicator">-</span><span class="w"> </span><span class="s">'DOMAIN-KEYWORD,-cn,DIRECT'</span>
+</span><span id="__span-10-28"><a id="__codelineno-10-28" name="__codelineno-10-28" href="#diy-nodes-trojan-on-sing-box-__codelineno-10-28"></a><span class="w">    </span><span class="p p-Indicator">-</span><span class="w"> </span><span class="s">'GEOIP,CN,DIRECT'</span>
+</span><span id="__span-10-29"><a id="__codelineno-10-29" name="__codelineno-10-29" href="#diy-nodes-trojan-on-sing-box-__codelineno-10-29"></a><span class="w">    </span><span class="p p-Indicator">-</span><span class="w"> </span><span class="s">'MATCH,trojan-group'</span>
+</span></code></pre></div></body></html></section></section></div><style>.print-site-enumerate-headings #index > h1:before { content: '1 ' }
 
                 .print-site-enumerate-headings #index h2:before { content: '1.' counter(counter-index-2) ' ' }
                 .print-site-enumerate-headings #index h2 {  counter-reset: counter-index-3 ;  counter-increment: counter-index-2 }
@@ -10267,6 +10535,11 @@ Jan 30 23:36:48 server-0hrxrx.novalocal sing-box[3807]: FATAL[0000] to continuin
 
                 .print-site-enumerate-headings #diy-nodes-anytls-reality-on-sing-box h2:before { content: '12.5.' counter(counter-diy-nodes-anytls-reality-on-sing-box-2) ' ' }
                 .print-site-enumerate-headings #diy-nodes-anytls-reality-on-sing-box h2 {  counter-increment: counter-diy-nodes-anytls-reality-on-sing-box-2 }
+            
+.print-site-enumerate-headings #diy-nodes-trojan-on-sing-box > h1:before { content: '12.6 ' }
+
+                .print-site-enumerate-headings #diy-nodes-trojan-on-sing-box h2:before { content: '12.6.' counter(counter-diy-nodes-trojan-on-sing-box-2) ' ' }
+                .print-site-enumerate-headings #diy-nodes-trojan-on-sing-box h2 {  counter-increment: counter-diy-nodes-trojan-on-sing-box-2 }
             </style>
 
 
